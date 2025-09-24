@@ -1,7 +1,7 @@
 import json
 import numpy as np
 
-with open("C:/Users/prachi.k/BMI_Calculator/data.json", "r") as rf:
+with open("../BMI_Calculator/data.json", "r") as rf:
     output_data = json.load(rf)
 
 
@@ -39,7 +39,7 @@ for data in output_data:
         data["Category"]=category[4]
         data["Health risk"]=health_risk[4]
 
-    elif(data["BMI"]>40):
+    elif data["BMI"]>40:
         data["Category"]=category[5]
         data["Health risk"]=health_risk[5]
     else:
